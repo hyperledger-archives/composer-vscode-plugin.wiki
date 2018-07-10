@@ -4,7 +4,8 @@ VScode Extension - Client Code
 The base for the VScode extension is created using a yeoman generator. The following code is boilerplate code. All code that extends this, or differs from this, should be prioritised in testing. 
 
 
-``` 'use strict';
+```
+'use strict';
 // The module 'vscode' contains the VS Code extensibility API
 // Import the module and reference it with the alias vscode in your code below
 import * as vscode from 'vscode';
