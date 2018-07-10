@@ -52,9 +52,9 @@ The first disposable creates the language client and starts it.
     context.subscriptions.push(disposable);
 ```
 
-  The second handles window detection. This checks that the active code window is related to composer, CTO ACL or QRY, so that we can apply the extension to these files and not others.
+The second handles window detection. This checks that the active code window is related to composer, CTO ACL or QRY, so that we can apply the extension to these files and not others.
  
- ```  
+```
 const disposable2 = window.onDidChangeActiveTextEditor((editor) => {
       if (!editor) {
         return;
@@ -76,9 +76,9 @@ const disposable2 = window.onDidChangeActiveTextEditor((editor) => {
     context.subscriptions.push(disposable2);
 ```
 
-The third checks if any changes have been made to the settings   
+The third checks if any changes have been made to the settings
 
-# ```
+```
 const disposable3 = workspace.onDidChangeConfiguration((params) => {
     // console.log(`CLIENT onDidChangeConfiguration ${JSON.stringify(params)}`); //debug
     // let conf = workspace.getConfiguration();
@@ -87,9 +87,9 @@ const disposable3 = workspace.onDidChangeConfiguration((params) => {
 ```
 
 Additionally, there is a section within the client code that handles the generation of UML diagrams from the model file. 
-This code is wrapped within one main function, and needs to be refactored before unit tests are written. 
+This code is wrapped within one main function and needs to be refactored before unit tests are written. 
 
-``` 
+```
 /**
  * Client handler for 'composer.generateUML' Command
  * @param {string} docContent - info passed from server - UML text as a string
